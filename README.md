@@ -2,6 +2,7 @@
 This is a repository for my Python code for GIS
 
 **Practice**
+
 GeoPython1.ipynb practices Python code based on Geo-Python 2026 lessons
 
 GeoPython2.ipynb practices coding based on Lesson 1 in Automating GIS Processes
@@ -13,6 +14,7 @@ GeoPython4.ipynb practices coding based on Lesson 2 sections "Geopandas: an into
 - Need to upload ne_110m_admin_0_countries.zip` in order for the code to work.
 
 **Exercises**
+
 AutoProcessGIS_Exercise1.ipynb works through Exercise 1 from Lesson 1
 - Need to upload `travel_times_2015_helsinki.txt` in order for code to work
 
