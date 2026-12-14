@@ -1,0 +1,8 @@
+id;name;addr
+0001;Itis;Itäkatu 1-7, 00930 Helsinki, Finland
+0002;Forum;Mannerheimintie 14–20, 00100 Helsinki, Finland
+0003;Iso-omena;Piispansilta 11, 02230 Espoo, Finland
+0004;Sello;Leppävaarankatu 3-9, 02600 Espoo, Finland
+0005;Jumbo;Shopping Center Jumbo-Flamingo, Vantaanportinkatu 3, 01510 Vantaa, Finland
+0006;REDI;Hermannin rantatie 5, 00580 Helsinki, Finland
+0007;Tripla;Mall of Tripla, Fredikanterassi 1, 00520 Helsinki, Finland
