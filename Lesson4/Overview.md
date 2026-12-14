@@ -3,7 +3,7 @@ In this lesson, we will get to know how geopandas handles some typical GIS opera
 aggregating geometries (e.g., smaller statistical units into larger ones), simplifying geometries (to be printed or shown at smaller map scales), 
 and classifying numerical data into categories for map display.
 
-Learning goals
+### Learning goals
 After this lesson, you should know how to:
 
 - create new geometries by adding, subtracting or intersecting two geometries,
