@@ -51,6 +51,7 @@ This is a repository for my Python code for my GIS Self-Study, this repository i
   - `Exercise-2-problem-1.ipynb`, `Exercise-2-problem-2.ipynb, and `Exercise-2-problem-3.ipynb` gives the layout for Exercise 2
   - `AutoProcessGIS_Exercise2.ipynb` works through Exercise 2 from Lesson 2
     - Need to upload `some_posts.csv` from the data folder in order for code to work
+    - `mysterious-polygon.gpkg` is output from the code and is saved in the data folder
    
 - *Lesson3*
   - `Exercise-3-Problem-1.ipynb`, `Exercise-3-Problem-2.ipynb`, and `Exercise-3-Problem-3.ipynb` gives the layout for Exercise 3
