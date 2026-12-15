@@ -9,6 +9,7 @@ This is a repository for my Python code for my GIS Self-Study, this repository i
 
 - *Lesson2*
   - `GeoPython3.ipynb` practices coding based on Lesson 2 sections "Managing file paths" and "Vector Data I/O"
+    - `europe_nuts_regions.geojson` is output from the code and is saved in the data folder
   - `GeoPython4.ipynb` practices coding based on Lesson 2 sections "Geopandas: an intoduction" and "Map projections"
     - Need to upload `paituli_30194634.zip` from the finland_topographic_database folder in the data folder in order for code to work. Just need the files in the 2022 folder
     - Need to upload `ne_110m_admin_0_countries.zip` from the world_countries folder from the data folder in order for the code to work.
