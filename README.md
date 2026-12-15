@@ -1,5 +1,6 @@
 # PythonGIS
-This is a repository for my Python code for my GIS Self-Study
+### Elisabeth Holmes
+This is a repository for my Python code for my GIS Self-Study, this repository is built off of the lessons in Automating GIS Processes 2026 (https://autogis-site.readthedocs.io/en/latest/).
 
 **Practice**
 - *Lesson1*
