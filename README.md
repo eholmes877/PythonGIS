@@ -14,7 +14,11 @@ This is a repository for my Python code for my GIS Self-Study
    
 - *Lesson3*
   - `GeoPython5.ipynb` practices coding based on Lesson 3 sections "Geocoding in geopandas" and "Point-in-polygon queries"
+    - Need to upload `addresses.txt` from the helsinki_addresses folder from the data folder in order for the code to work.
+    - `addresses.gpkg` is output from the code and saved in the data folder
   - `GeoPython6.ipynb` practices coding based on Lesson 3 sections "Intersect" and "Spatial join"
+    - Need to upload `addresses.gpkg` which was created in `GeoPython5.ipynb` and is saved in the data folder
+    - `addresses.gpkg` is output from the code with a new layer `addresses_with_population_data` and is saved in the data folder
 
 - *Lesson4*
   - `GeoPython7.ipynb` practices coding based on Lesson 4 sections "Overlay analysis" and "Aggregating data"
@@ -23,13 +27,16 @@ This is a repository for my Python code for my GIS Self-Study
 - *Lesson5*
   - `GeoPython9.ipynb` practices coding based on Lesson 5 section "Static maps"
   - `GeoPython10.ipynb` practices coding based on Lesson 5 section "Interactive maps"
+    - Need to upload `addresses.gpkg` which was created in `GeoPython5.ipynb` and is saved in the data folder
 
 - *Lesson6*
   - `GeoPython11.ipynb` practices coding based on Lesson 6 section "Retrieving data from OpenStreetMap"
   - `GeoPython12.ipynb` practices coding based on Lesson 6 section "Network analysis in Python"
+    - `OSM_Kamppi.gpkg` is output from the code and is saved in the data folder
   
 - *Lesson7*
   - `GeoPython13.ipynb` practices coding based on Lesson 7 section "Exploring raster data in Python"
+    - Need to upload `sentinel_Nuuksio_small.tif` from the data folder in order for the code to work
   - `GeoPython14.ipynb` practices coding based on Lesson 7 section "Processing and Analysis of Raster Data"
 
 **Exercises**
@@ -46,15 +53,33 @@ This is a repository for my Python code for my GIS Self-Study
 - *Lesson3*
   - `Exercise-3-Problem-1.ipynb`, `Exercise-3-Problem-2.ipynb`, and `Exercise-3-Problem-3.ipynb` gives the layout for Exercise 3
   - `AutoProcessGIS_Exercise3.ipynb` works through Exercise 3 from Lesson 3
+    - Prepared `shopping_centres.txt` to be used in the code, it is saved in the data folder
+    - `shopping_centres.gpkg` is output from the code and is saved in the data folder, so that it can be uploaded and used later in the Exercise
+    - `shopping_centres.gpkg` is output with a new layer `buffers` and is saved in the data folder, so that it can be uploaded and used later in the Exercise
 
 - *Lesson4*
   - `Exercise-4-problem-1.ipynb` and `Exercise-4-problem-2.ipynb` gives the layout for Exercise 4
   - `AutoProcessGIS_Exercise4.ipynb` works through Exercise 4 from Lesson 4
+    - Need to upload `YKR_grid_EPSG3067.gpkg` from the data folder in order for code to work
+    - Need to upload the seven `travel_times_to_[XXXXX]_[Shopping_Centre].txt` files from the data folder in order for the code to work
+    - `shopping_centre_accessibility.png` is output from the code and is saved in the data folder
+    - `dominance_areas.png` is output from the code and is saved in the data folder
+    - `dominance_area_pt.png` is output from the code and is saved in the data folder
 
 - *Lesson5*
   - `Exercise-5-problem-1.ipynb` and `Exercise-5-problem-2.ipynb` gives the layout for Exercise 5
+  - `AutoProcessGIS_Exercise5.mp4` is added as a video scroll through the codebook, in case `AutoProcessGIS_Exercise5.ipynb` does not load, because it does not appear that it is loading correctly in the GitHub
   - `AutoProcessGIS_Exercise5.ipynb` works through Exercise 5 from Lesson 5
+    - Need to upload `EuroGDP.csv` from the data folder in order for the code to work
+    - `european_gdp_2025.png is output from the code and is saved in the data folder
+    - Need to upload `YKR_grid_EPSG3067.gpkg` from the data folder in order for code to work
+    - Need to upload the seven `travel_times_to_[XXXXX]_[Shopping_Centre].txt` files from the data folder in order for the code to work
+    - `shopping_travel_distance_map.html` is output from the code and is saved in the data folder
 
 - *Lesson7*
   - `Exercise-6-problem-1.ipynb` and `Exercise-6-problem-2.ipynb` gives the layout for Exercise 6
   - `AutoProcessGIS_Exercise6.ipynb` works through Exercise 6 from Lesson 7
+    - Need to upload `tday_2023.tif` from the data folder in order for the code to work
+    - Need to upload `sentinel2_Nuuksio_small.tif` in order for the code to work, this can be found in `sentinel2_Nuuksio_small.zip` in the data folder
+    - `NDVI.tif` is output from the code and is saved in the data folder
+    - 
