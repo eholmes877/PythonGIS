@@ -83,4 +83,3 @@ This is a repository for my Python code for my GIS Self-Study, this repository i
     - Need to upload `tday_2023.tif` from the data folder in order for the code to work
     - Need to upload `sentinel2_Nuuksio_small.tif` in order for the code to work, this can be found in `sentinel2_Nuuksio_small.zip` in the data folder
     - `NDVI.tif` is output from the code and is saved in the data folder
-    - 
