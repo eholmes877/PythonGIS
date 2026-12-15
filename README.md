@@ -4,7 +4,7 @@ This is a repository for my Python code for my GIS Self-Study, this repository i
 
 **Practice**
 - *Lesson1*
-  - `GeoPython1.ipynb` practices Python code based on Geo-Python 2026 lessons
+  - `GeoPython1.ipynb` practices Python code based on Geo-Python 2026 lessons (https://geo-python-site.readthedocs.io/en/latest/index.html)
   - `GeoPython2.ipynb` practices coding based on Lesson 1 in Automating GIS Processes
 
 - *Lesson2*
