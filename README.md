@@ -2,7 +2,7 @@
 ### Elisabeth Holmes
 This is a repository for my Python code for my GIS Self-Study, this repository is built off of the lessons in Automating GIS Processes 2026 (https://autogis-site.readthedocs.io/en/latest/).
 
-**Practice**
+#### **Practice**
 - *Lesson1*
   - `GeoPython1.ipynb` practices Python code based on Geo-Python 2026 lessons (https://geo-python-site.readthedocs.io/en/latest/index.html)
   - `GeoPython2.ipynb` practices coding based on Lesson 1 in Automating GIS Processes
@@ -40,7 +40,7 @@ This is a repository for my Python code for my GIS Self-Study, this repository i
     - Need to upload `sentinel_Nuuksio_small.tif` from the data folder in order for the code to work
   - `GeoPython14.ipynb` practices coding based on Lesson 7 section "Processing and Analysis of Raster Data"
 
-**Exercises**
+#### **Exercises**
 - *Lesson1*
   - `Exercise-1-problem-1-1.ipynb` and `Exercise-1-problem-3-4.ipynb` gives the layout for Exercise 1
   - `AutoProcessGIS_Exercise1.ipynb` works through Exercise 1 from Lesson 1
